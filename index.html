@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102747">
+  <title>MEDTRACE — Medical Data Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">M</div>
+      <div>
+        <h1>MEDTRACE</h1>
+        <p>Medical Data Intelligence</p>
+      </div>
+    </div>
+    <span class="prototype">ПРОТОТИП</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">MEDTRACE PRE-VISIT</div>
+      <h2>История пациента.<br><span>В одном месте.</span></h2>
+      <p class="hero-text">
+        Инструмент подготовки медицинских документов к приёму врача.
+      </p>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card">
+        <strong id="docCount">0</strong>
+        <span>Документов</span>
+      </article>
+      <article class="stat-card">
+        <strong id="eventCount">0</strong>
+        <span>Событий</span>
+      </article>
+      <article class="stat-card">
+        <strong id="reviewCount">0</strong>
+        <span>На проверке</span>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <h3>Медицинские документы</h3>
+        <span class="demo-label">ДЕМО</span>
+      </div>
+
+      <label class="upload-zone" for="fileInput">
+        <span class="plus">+</span>
+        <strong>Добавить документы</strong>
+        <span>Выбери PDF-файлы на устройстве</span>
+        <input id="fileInput" type="file" accept=".pdf,application/pdf" multiple>
+      </label>
+
+      <div id="status" class="status" aria-live="polite">
+        Пока документов нет. Добавь PDF для начала работы.
+      </div>
+
+      <div id="documents" class="documents">
+        <div class="empty-state">Здесь появятся загруженные документы.</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <h3>Хронология событий</h3>
+        <span class="demo-label">ПО ДАТАМ</span>
+      </div>
+      <div id="timeline" class="timeline">
+        <div class="empty-state">После обработки документов здесь появится хронология.</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <h3>Резюме документов</h3>
+      </div>
+      <p class="muted">
+        Автоматически извлечённая информация для предварительного ознакомления.
+        Все данные необходимо проверить по оригиналам.
+      </p>
+      <div id="summary" class="summary">
+        <p>Резюме пока не сформировано.</p>
+      </div>
+    </section>
+
+    <section class="notice">
+      <strong>Важно</strong>
+      <p>
+        MEDTRACE — демонстрационный инструмент для работы с документами.
+        Он не является медицинским изделием, не устанавливает диагнозы,
+        не рекомендует лечение и не заменяет врача.
+        Используй только искусственные тестовые документы.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    MEDTRACE © 2026 · Prototype
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
